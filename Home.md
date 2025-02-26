@@ -1,4 +1,4 @@
-** SmartTraffic AI Roadmap: AI & Analytics Layer Approach (3 Months)**
+**SmartTraffic AI Roadmap: AI & Analytics Layer Approach (3 Months)**
 
 Approach:This roadmap focuses on the AI and analytics layer of the SmartTraffic AI system, emphasizing data processing, model development, and integration. The plan is divided into three phases, each with key tasks and milestones.
 
