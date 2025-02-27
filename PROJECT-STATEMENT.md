@@ -13,12 +13,14 @@ v. Derrick Gacheru - SCT211-0004/2021
 <br>
 vi.John Kibet -  SCT211-0455/2022
 <br>
-**1.INTRODUCTION**
+**1.INTRODUCTION** 
+
 <br>
 Traffic congestion is one of the biggest challenges in modern cities, leading to billions in lost
 productivity, increased fuel consumption, and high carbon emissions. Traditional traffic
 management systems rely on predefined signal timers and manual monitoring, making them
 inefficient and reactive rather than proactive.
+
 <br>
 SmartTraffic AI is a smart AI-powered traffic management system that utilizes real-time
 data, computer vision, and AI-driven predictive modeling to dynamically control traffic
@@ -27,6 +29,7 @@ By integrating Artificial Intelligence (AI), Machine Learning (ML), Internet of 
 and Edge Computing, SmartTraffic AI will transform how cities monitor, control, and
 optimize urban traffic. The goal is to reduce congestion, minimize accidents, lower fuel
 costs, and enhance overall urban mobility.
+
 <br>
 **2.PROBLEM STATEMENT**
 Traffic congestion is a global problem, causing major economic and environmental
@@ -58,8 +61,10 @@ To develop and deploy SmartTraffic AI, the following resources will be required:
 * Regulatory Compliance Experts – Ensuring compliance with smart city regulations & privacy laws.
 * Marketing & Business Development – Selling to governments, transport agencies, and ride-hailing companies.
 <br>
+
 **6. Methodology**
 SmartTraffic AI will follow a Waterfall methodology approach. This ensures that each phase is thoroughly completed before moving to the next, making it ideal for a complex and structured project like SmartTraffic AI.
+
 <br>
 **Phase 1: Requirement Analysis & Feasibility Study**
  **Objective: Define the project scope, user requirements, and feasibility.**
@@ -68,11 +73,13 @@ Gather traffic management pain points from stakeholders (government agencies, tr
 Identify required AI and IoT technologies.
 Conduct feasibility studies on data sources, cloud infrastructure, and computing power.
 Define regulatory and compliance requirements.
+
 <br>
  **Deliverables:**
 Software Requirement Specification (SRS)
 Feasibility Report
 Project Timeline & Budget Estimate
+
 <br>
 **Phase 2: System Design**
 **Objective: Architect the system’s functionality, database schema, and AI models.**
