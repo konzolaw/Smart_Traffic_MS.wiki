@@ -144,6 +144,3 @@ Progress will be tracked using **milestone-based tracking** with **Key Performan
 
 ---
 
-## **8. Key Question Addressed: How to Build a Commercialized Product?**  
-
-SmartTraffic AI aims to create a **commercially viable** and **scalable** product that addresses real-world traffic management issues. By leveraging **AI, IoT, and data analytics**, while forming **strategic partnerships with governments and private sector players**, the system can effectively **improve urban mobility, reduce congestion, and generate sustainable revenue** in Kenya’s growing cities.
