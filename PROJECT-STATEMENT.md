@@ -1,12 +1,18 @@
 **SmartTraffic AI**
 **Members (Assign roles)**
-i. Joseph Kirika - SCT211-0061/2022
-ii. Irke Konzolo - SCT211-0081/2022
-iii. Felix Ombongi - SCT211-0017/2022
-iv. Allan Canon - SCT211-0019/2020
-v. Derrick Gacheru - SCT211-0004/2021
-vi.John Kibet -  SCT211-0455/2022
 
+i. Joseph Kirika - SCT211-0061/2022
+</br>
+ii. Irke Konzolo - SCT211-0081/2022
+</br>
+iii. Felix Ombongi - SCT211-0017/2022
+</br>
+iv. Allan Canon - SCT211-0019/2020
+</br>
+v. Derrick Gacheru - SCT211-0004/2021
+</br>
+vi.John Kibet -  SCT211-0455/2022
+</br>
 **INTRODUCTION**
 Traffic congestion is one of the biggest challenges in modern cities, leading to billions in lost
 productivity, increased fuel consumption, and high carbon emissions. Traditional traffic
