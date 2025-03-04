@@ -179,6 +179,7 @@ As Kenya continues its digital transformation journey, SmartTraffic AI offers a 
 
 #  References
 Klopp, J., Williams, S., Waiganjo, P., & Orwa, D. (2019). Leveraging digital technologies for social inclusion: The use of mobile phones in Kenya's matatu industry. Digital Geography and Society, 1(1), 100002.
+
 Klopp, J., Williams, S., & Mahendra, A. (2020). Mobility in a time of change: Mapping Nairobi's transport landscape. Transport Reviews, 40(5), 662-685.
 Kenya Institute for Public Policy Research and Analysis. (2022). Economic Survey 2022: Special Focus on Urban Mobility. KIPPRA, Nairobi.
 Konza Technopolis Development Authority. (2021). Konza Technopolis Strategic Plan 2020-2025. KTDA, Nairobi.
@@ -193,3 +194,11 @@ Wanjiru, R., & Matara, F. (2022). Public transportation systems in Kenya: Challe
 Wang, J., Chen, R., & Li, Z. (2022). Deep Learning Approaches for Traffic Flow Prediction: A Comparative Study. IEEE Transactions on Intelligent Transportation Systems, 23(3), 2101-2110.
 Williams, S., White, A., Waiganjo, P., Orwa, D., & Klopp, J. (2023). The Digital Matatus project: Using technology to improve public transport. Transportation Research Interdisciplinary Perspectives, 15, 100674.
 
+#  AUTHORS
+
+OMBONGI FELIX ONGARO
+IRKE KONZOLOW
+JOSEPH KIRIKA
+JOHN KIBET
+ALLAN CANON
+DERICK GICHERU
