@@ -208,7 +208,7 @@ As Kenya continues its digital transformation journey, SmartTraffic AI offers a 
 #  AUTHORS
 
 * OMBONGI FELIX ONGARO
-* IRKE KONZOLOW
+* IRKE KONZOLO
 * JOSEPH KIRIKA
 * JOHN KIBET
 * ALLAN CANON
